@@ -2,10 +2,10 @@ import { NextRequest, NextResponse } from 'next/server'
 import { leadSchema } from '@/lib/validators'
 import { supabaseServer } from '@/lib/supabaseServer'
 import { getSheetsService } from '@/lib/sheets'
-import { RateLimiter } from 'rate-limiter-flexible'
+import { RateLimiterMemory } from 'rate-limiter-flexible'
 
 // Rate limiting
-const rateLimiter = new RateLimiter({
+const rateLimiter = new RateLimiterMemory({
   keyPrefix: 'leads',
   points: 5, // 5 requests
   duration: 60, // per 60 seconds

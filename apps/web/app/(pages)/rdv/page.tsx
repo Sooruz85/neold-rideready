@@ -212,7 +212,7 @@ export default function RDVPage() {
             Retour aux simulateurs
           </Link>
           <Link href="/" className="btn-secondary">
-            Retour à l'accueil
+            Retour à l&apos;accueil
           </Link>
         </div>
       </div>

@@ -150,7 +150,7 @@ export default function QuizPage() {
               </div>
               <div className="ml-3 text-sm">
                 <label htmlFor="optin" className="text-gray-700">
-                  J'accepte de recevoir des informations sur les vélos électriques et les offres Neold
+                  J&apos;accepte de recevoir des informations sur les vélos électriques et les offres Neold
                 </label>
               </div>
             </div>
@@ -174,7 +174,7 @@ export default function QuizPage() {
                 {isSubmitting ? 'Envoi en cours...' : 'Continuer vers les simulateurs'}
               </button>
               <Link href="/" className="btn-secondary text-center">
-                Retour à l'accueil
+                Retour à l&apos;accueil
               </Link>
             </div>
           </form>
@@ -182,9 +182,9 @@ export default function QuizPage() {
           <div className="mt-8 p-4 bg-blue-50 rounded-lg">
             <h3 className="font-semibold text-blue-900 mb-2">Prochaines étapes :</h3>
             <ul className="text-sm text-blue-800 space-y-1">
-              <li>• Simulateur TCO pour comparer neuf vs reconditionné</li>
-              <li>• Simulateur FMD pour les entreprises</li>
-              <li>• Planification d'un RDV gratuit</li>
+                <li>• Simulateur TCO pour comparer neuf vs reconditionné</li>
+                <li>• Simulateur FMD pour les entreprises</li>
+                <li>• Planification d&apos;un RDV gratuit</li>
             </ul>
           </div>
         </div>

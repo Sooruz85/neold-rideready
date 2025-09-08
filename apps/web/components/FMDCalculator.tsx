@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useCallback } from 'react'
 import { trackEvent } from '@/lib/ga'
 import calculConfig from '@/config/calcul.json'
 
@@ -36,11 +36,7 @@ export function FMDCalculator() {
 
   const [result, setResult] = useState<FMDResult | null>(null)
 
-  useEffect(() => {
-    calculateFMD()
-  }, [params])
-
-  const calculateFMD = () => {
+  const calculateFMD = useCallback(() => {
     const { bikePrice, fmdAmount, employeeContribution, horizonYears, publicTransportCost } = params
 
     // Calcul des contributions
@@ -87,7 +83,11 @@ export function FMDCalculator() {
       fmd_amount: fmdAmount,
       horizon_years: horizonYears,
     })
-  }
+  }, [params])
+
+  useEffect(() => {
+    calculateFMD()
+  }, [calculateFMD])
 
   const handleParamChange = (key: string, value: number) => {
     setParams(prev => ({
@@ -239,8 +239,8 @@ export function FMDCalculator() {
               <h4 className="font-semibold text-blue-800 mb-2">Avantages FMD</h4>
               <ul className="space-y-1 text-blue-700 text-sm">
                 <li>• Déductible des charges sociales</li>
-                <li>• Exonéré d'impôt sur le revenu</li>
-                <li>• Jusqu'à 600€ par an</li>
+                <li>• Exonéré d&apos;impôt sur le revenu</li>
+                <li>• Jusqu&apos;à 600€ par an</li>
                 <li>• Engagement 3 ans minimum</li>
               </ul>
             </div>
@@ -253,8 +253,8 @@ export function FMDCalculator() {
         <h3 className="text-lg font-semibold text-yellow-900 mb-2">Informations importantes</h3>
         <div className="text-yellow-800 text-sm space-y-2">
           <p>• Le FMD est un avantage fiscal pour les entreprises qui souhaitent favoriser les mobilités durables</p>
-          <p>• L'employeur peut déduire le montant du FMD de ses charges sociales</p>
-          <p>• Le salarié ne paie pas d'impôt sur le revenu sur le montant du FMD</p>
+          <p>• L&apos;employeur peut déduire le montant du FMD de ses charges sociales</p>
+          <p>• Le salarié ne paie pas d&apos;impôt sur le revenu sur le montant du FMD</p>
           <p>• Engagement minimum de 3 ans pour le salarié</p>
         </div>
       </div>

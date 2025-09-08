@@ -61,7 +61,7 @@ export default function ThankYouPage() {
               </div>
               <h3 className="font-semibold text-gray-900 mb-2">Essai gratuit</h3>
               <p className="text-sm text-gray-600">
-                Testez votre vélo idéal lors d'un essai gratuit de 30 minutes
+                Testez votre vélo idéal lors d&apos;un essai gratuit de 30 minutes
               </p>
             </div>
           </div>
@@ -119,7 +119,7 @@ export default function ThankYouPage() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/" className="btn-secondary">
-              Retour à l'accueil
+              Retour à l&apos;accueil
             </Link>
             <Link href="/rdv" className="btn-primary">
               Prendre un autre RDV

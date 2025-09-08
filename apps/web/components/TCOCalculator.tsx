@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useCallback } from 'react'
 import { trackEvent } from '@/lib/ga'
 import calculConfig from '@/config/calcul.json'
 
@@ -50,11 +50,7 @@ export function TCOCalculator() {
 
   const [result, setResult] = useState<TCOResult | null>(null)
 
-  useEffect(() => {
-    calculateTCO()
-  }, [params])
-
-  const calculateTCO = () => {
+  const calculateTCO = useCallback(() => {
     const { horizonYears, annualKm, newBikePrice, refurbBikePrice, maintenancePerYear, insurancePerYear, batteryReplacementProb, batteryReplacementCost, resaleRateNew, resaleRateRefurb } = params
 
     // Calculate costs
@@ -105,7 +101,11 @@ export function TCOCalculator() {
       annual_km: annualKm,
       horizon_years: horizonYears,
     })
-  }
+  }, [params])
+
+  useEffect(() => {
+    calculateTCO()
+  }, [calculateTCO])
 
   const handleParamChange = (key: string, value: number) => {
     setParams(prev => ({

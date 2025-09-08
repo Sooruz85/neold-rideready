@@ -22,7 +22,7 @@ export default function TCOSimulatorPage() {
           </h1>
           <p className="text-gray-600 max-w-3xl mx-auto">
             Comparez le coût total entre un vélo électrique neuf et reconditionné sur 3 ans. 
-            Inclut l'achat, la maintenance, l'assurance et la valeur de revente.
+            Inclut l&apos;achat, la maintenance, l&apos;assurance et la valeur de revente.
           </p>
         </div>
 
@@ -36,7 +36,7 @@ export default function TCOSimulatorPage() {
             Prendre RDV
           </Link>
           <Link href="/" className="btn-secondary">
-            Retour à l'accueil
+              Retour à l&apos;accueil
           </Link>
         </div>
       </div>
