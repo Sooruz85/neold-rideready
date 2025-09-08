@@ -1,0 +1,22 @@
+{
+  "name": "rideready-neold",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RideReady by Neold - Monorepo pour la vente de vélos électriques reconditionnés",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "start": "pnpm --filter web start",
+    "lint": "pnpm --filter web lint",
+    "typecheck": "pnpm --filter web typecheck",
+    "seed": "pnpm --filter web seed"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "packageManager": "pnpm@8.0.0"
+}

@@ -1,0 +1,16 @@
+{
+  "horizon_years": 3,
+  "assumptions": {
+    "new_bike_price": 2200,
+    "refurb_bike_price": 1200,
+    "maintenance_per_year": 120,
+    "insurance_per_year": 80,
+    "battery_replacement_prob": 0.15,
+    "battery_replacement_cost": 350,
+    "resale_rate_new": 0.45,
+    "resale_rate_refurb": 0.35,
+    "co2_manufacturing_new": 150,
+    "co2_manufacturing_refurb": 30,
+    "co2_km_avoided_vs_car_g": 120
+  }
+}
